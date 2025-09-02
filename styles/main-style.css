@@ -1,8 +1,8 @@
 :root {
-  --text-color: white;
-  --bg-img: linear-gradient(to right, #97ead2, #8cc7a1);
-  --btn-width: 120px;
-  --btn-height: 30px;
+  --text-color: black;
+  --bg-img: #d5d4cc;
+  --btn-width: 8%;
+  --btn-height: 200%;
   --btn-width-hover: 130px;
   --btn-height-hover: 40px;
   --btn-col: rgba(0, 0, 0, 0);
@@ -19,25 +19,23 @@ img {
 
 
 body {
-  font-family: "Open Sans", sans-serif;
+  font-family:"Roboto Mono", monospace; 
   color: var(--text-color);
   font-optical-sizing: auto;
-  font-weight: 500;
+  font-weight: 400;
+  font-size: 20px;
   text-align: center;
   background: var(--bg-img) top center/cover;
 }
 
-body p {
-  font-size: 130%;
-}
-
 body h1 {
-  font-size: 200%;
+  font-size: 250%;
 }
 
 body h2 {
-  text-decoration: underline white;
-  font-weight: 700;
+  text-decoration: underline black;
+  font-weight: 600;
+  font-size: 200%;
 }
 
 a {
@@ -46,7 +44,7 @@ a {
 }
 
 body p {
-  white-space: pre;
+  margin: 0 40vh;
 }
 
 #buttons-box {
@@ -55,9 +53,9 @@ body p {
   align-items: center;
   width: 100%;
   left: 0;
-  bottom: 20px;
+  bottom: 3vh;
   position: fixed;
-  gap: 20px;
+  gap: 15px;
 }
 
 .button {
